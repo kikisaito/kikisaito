@@ -49,6 +49,14 @@ Software Engineering student · Open to remote junior roles</p>
 <td><a href="https://github.com/kikisaito/-kotaro-frontend"><b>Kotaro</b></a></td>
 <td>API auditing and hardening platform: register your API, audit it and get findings, a report and a protection pack. Next.js + TypeScript.</td>
 </tr>
+<tr>
+<td><a href="https://github.com/kikisaito/sonora"><b>Sonora</b></a></td>
+<td>Music discovery social network: share a song with a photo and its story, synced lyrics, a customizable profile Space and privacy decided in the database. Next.js + PostgreSQL, live at <a href="https://sonora.kikisait0.me">sonora.kikisait0.me</a>.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/kikisaito/PixelEvoAG"><b>PixelEvoAG</b></a></td>
+<td>Genetic algorithm that rebuilds a photograph with semi-transparent geometric shapes, measured with fitness and SSIM and compared against random search. Python.</td>
+</tr>
 </table>
 
 <h3>Certifications</h3>
